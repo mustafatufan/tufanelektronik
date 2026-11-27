@@ -331,9 +331,9 @@
 			padding: 0.45rem 0;
 			font-size: 0.95rem;
 			border-bottom: 1px solid var(--blue-light);
-			/* very long compound words (Finnish, Estonian, German) break instead of overflowing */
+			/* safety net: a word too long for the line breaks instead of overflowing
+			   (the longest ones carry soft hyphens in their language file) */
 			overflow-wrap: anywhere;
-			hyphens: auto;
 		}
 
 		.service-list li:last-child {
@@ -561,7 +561,7 @@
 				<h2>Our services</h2>
 				<ul class="service-list">
 					<li><span class="icon"><i class="fas fa-tv" aria-hidden="true"></i></span> CRT, LCD, plasma and 3D TVs</li>
-					<li><span class="icon"><i class="fas fa-compact-disc" aria-hidden="true"></i></span> MP3, MP4, DVD and other digital systems</li>
+					<li><span class="icon"><i class="fas fa-compact-disc" aria-hidden="true"></i></span> MP3, MP4 and DVD players and other digital devices</li>
 					<li><span class="icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span> Satellite dish systems and products</li>
 					<li><span class="icon"><i class="fas fa-car" aria-hidden="true"></i></span> Car audio systems and products</li>
 					<li><span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span> Home electronics</li>
@@ -575,7 +575,7 @@
 		<div class="info-card">
 			<div class="card-inner">
 				<h2>Contact</h2>
-				<p class="contact-intro">Whatever the make or model, you can contact us about any problem that falls within our services. We can speak Turkish or German.</p>
+				<p class="contact-intro">Whatever the make or model, you can contact us about any problem covered by our services. We can help you in Turkish or German.</p>
 				<ul class="contact-list">
 					<li>
 						<a href="https://wa.me/905322625477">

@@ -10,7 +10,7 @@
 	"services_title": "Naše služby",
 	"svc_tv": "CRT, LCD, plazmové a 3D televízory",
 	"svc_digital": "MP3, MP4, DVD a ďalšie digitálne zariadenia",
-	"svc_satellite": "Satelitné anténne systémy a príslušenstvo",
+	"svc_satellite": "Satelitné antény a príslušenstvo",
 	"svc_car": "Autorádiá, autohifi a príslušenstvo",
 	"svc_home": "Domáca elektronika",
 	"svc_repair": "Opravy, montáž, predaj a servis",
@@ -25,7 +25,7 @@
 	"location_title": "Adresa",
 	"country": "Turecko",
 	"map_title": "Tufan Elektronik na mape – Narlıdere, Izmir",
-	"footer": "Od roku 1984, <strong>už {n} {unit}</strong>, na rovnakej adrese a na rovnakom telefónnom čísle.",
+	"footer": "Od roku 1984, <strong>už {n} {unit}</strong>, na tej istej adrese a na tom istom telefónnom čísle.",
 	"years_forms": {
 		"one": "rok",
 		"few": "roky",

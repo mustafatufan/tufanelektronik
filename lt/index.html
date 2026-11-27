@@ -331,9 +331,9 @@
 			padding: 0.45rem 0;
 			font-size: 0.95rem;
 			border-bottom: 1px solid var(--blue-light);
-			/* very long compound words (Finnish, Estonian, German) break instead of overflowing */
+			/* safety net: a word too long for the line breaks instead of overflowing
+			   (the longest ones carry soft hyphens in their language file) */
 			overflow-wrap: anywhere;
-			hyphens: auto;
 		}
 
 		.service-list li:last-child {
@@ -575,7 +575,7 @@
 		<div class="info-card">
 			<div class="card-inner">
 				<h2>Kontaktai</h2>
-				<p class="contact-intro">Kad ir koks būtų prekės ženklas ar modelis, galite kreiptis į mus dėl bet kokios problemos, susijusios su mūsų paslaugomis. Galime kalbėti turkiškai arba vokiškai.</p>
+				<p class="contact-intro">Kad ir koks būtų gamintojas ar modelis, galite kreiptis į mus dėl bet kokios problemos, susijusios su mūsų paslaugomis. Susikalbėsime turkiškai arba vokiškai.</p>
 				<ul class="contact-list">
 					<li>
 						<a href="https://wa.me/905322625477">

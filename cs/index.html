@@ -331,9 +331,9 @@
 			padding: 0.45rem 0;
 			font-size: 0.95rem;
 			border-bottom: 1px solid var(--blue-light);
-			/* very long compound words (Finnish, Estonian, German) break instead of overflowing */
+			/* safety net: a word too long for the line breaks instead of overflowing
+			   (the longest ones carry soft hyphens in their language file) */
 			overflow-wrap: anywhere;
-			hyphens: auto;
 		}
 
 		.service-list li:last-child {
@@ -562,7 +562,7 @@
 				<ul class="service-list">
 					<li><span class="icon"><i class="fas fa-tv" aria-hidden="true"></i></span> CRT, LCD, plazmové a 3D televizory</li>
 					<li><span class="icon"><i class="fas fa-compact-disc" aria-hidden="true"></i></span> MP3, MP4, DVD a další digitální zařízení</li>
-					<li><span class="icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span> Satelitní anténní systémy a příslušenství</li>
+					<li><span class="icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span> Satelitní antény a příslušenství</li>
 					<li><span class="icon"><i class="fas fa-car" aria-hidden="true"></i></span> Autorádia, autohifi a příslušenství</li>
 					<li><span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span> Domácí elektronika</li>
 					<li><span class="icon"><i class="fas fa-tools" aria-hidden="true"></i></span> Opravy, montáž, prodej a servis</li>
@@ -575,7 +575,7 @@
 		<div class="info-card">
 			<div class="card-inner">
 				<h2>Kontakt</h2>
-				<p class="contact-intro">Ať už jde o jakoukoli značku či model, můžete se na nás obrátit s každým problémem, který spadá do našich služeb. Domluvíme se turecky nebo německy.</p>
+				<p class="contact-intro">Ať už jde o jakoukoli značku či model, můžete se na nás obrátit s každým problémem, který se týká našich služeb. Domluvíme se turecky nebo německy.</p>
 				<ul class="contact-list">
 					<li>
 						<a href="https://wa.me/905322625477">

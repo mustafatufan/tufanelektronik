@@ -331,9 +331,9 @@
 			padding: 0.45rem 0;
 			font-size: 0.95rem;
 			border-bottom: 1px solid var(--blue-light);
-			/* very long compound words (Finnish, Estonian, German) break instead of overflowing */
+			/* safety net: a word too long for the line breaks instead of overflowing
+			   (the longest ones carry soft hyphens in their language file) */
 			overflow-wrap: anywhere;
-			hyphens: auto;
 		}
 
 		.service-list li:last-child {
@@ -562,7 +562,7 @@
 				<ul class="service-list">
 					<li><span class="icon"><i class="fas fa-tv" aria-hidden="true"></i></span> CRT, LCD, plazmové a 3D televízory</li>
 					<li><span class="icon"><i class="fas fa-compact-disc" aria-hidden="true"></i></span> MP3, MP4, DVD a ďalšie digitálne zariadenia</li>
-					<li><span class="icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span> Satelitné anténne systémy a príslušenstvo</li>
+					<li><span class="icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span> Satelitné antény a príslušenstvo</li>
 					<li><span class="icon"><i class="fas fa-car" aria-hidden="true"></i></span> Autorádiá, autohifi a príslušenstvo</li>
 					<li><span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span> Domáca elektronika</li>
 					<li><span class="icon"><i class="fas fa-tools" aria-hidden="true"></i></span> Opravy, montáž, predaj a servis</li>
@@ -625,7 +625,7 @@
 <footer>
 	<div class="container">
 		<!-- the number is the fallback shown without JavaScript; the script below keeps it current -->
-		<p>Od roku 1984, <strong>už <span id="years">42</span> <span id="years-unit" data-forms="{&quot;one&quot;:&quot;rok&quot;,&quot;few&quot;:&quot;roky&quot;,&quot;other&quot;:&quot;rokov&quot;}">rokov</span></strong>, na rovnakej adrese a na rovnakom telefónnom čísle.</p>
+		<p>Od roku 1984, <strong>už <span id="years">42</span> <span id="years-unit" data-forms="{&quot;one&quot;:&quot;rok&quot;,&quot;few&quot;:&quot;roky&quot;,&quot;other&quot;:&quot;rokov&quot;}">rokov</span></strong>, na tej istej adrese a na tom istom telefónnom čísle.</p>
 	</div>
 </footer>
 
